@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dado Tea Lunch Special</title>
+</head>
+<body>
+
+<form style="border: 1px solid black; padding: 10px; width: 350px;">
+
+    <h2>Dado Tea Lunch Special</h2>
+
+    <p>
+        Monday through Friday<br>
+        11 am – 3 pm<br>
+        $9.95 plus tax
+    </p>
+
+    <p>Includes sandwich, snack, and drink.</p>
+
+    <fieldset>
+        <legend>Order Information</legend>
+
+        Name<br>
+        <input type="text" name="name">
+
+        <p>
+            <input type="radio" name="order"> Here<br>
+            <input type="radio" name="order"> To Go
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Sandwiches</legend>
+
+        Monday<br>
+        <input type="radio" name="sandwich"> Tomato Mozzarella<br>
+        <input type="radio" name="sandwich"> Chicken Salad<br>
+
+        Tuesday<br>
+        <input type="radio" name="sandwich"> Greek Salad Wrap<br>
+        <input type="radio" name="sandwich"> Tofu Wrap<br>
+
+        Wednesday<br>
+        <input type="radio" name="sandwich"> Red Pepper Hummus<br>
+        <input type="radio" name="sandwich"> Roasted Turkey<br>
+
+        Thursday<br>
+        <input type="radio" name="sandwich"> Carrot-Ginger Hummus Wrap<br>
+        <input type="radio" name="sandwich"> Egg Salad<br>
+
+        Friday<br>
+        <input type="radio" name="sandwich"> Dado Wrap<br>
+        <input type="radio" name="sandwich"> Tuna Salad<br>
+
+        <hr>
+
+        <input type="checkbox"> Gluten Free Bread (75¢ extra)
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Snack</legend>
+
+        Snacks<br>
+        <input type="radio" name="snack"> Apple<br>
+        <input type="radio" name="snack"> Banana<br>
+        <input type="radio" name="snack"> Potato Chips
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Drink</legend>
+
+        Drinks<br>
+
+        <select name="drink">
+            <option>Hot Black Tea - Keemun</option>
+            <option>Coffee</option>
+            <option>Iced Coffee</option>
+            <option>Organic Peppermint</option>
+            <option>Hot Sencha Green Tea</option>
+            <option>Iced Sencha Green Tea</option>
+            <option>Hot Keemun Black Tea</option>
+            <option>Iced Keemun Black Tea</option>
+        </select>
+
+        <p>
+            <input type="checkbox"> Large drink (75¢ extra)
+        </p>
+
+    </fieldset>
+
+    <br>
+    <button type="submit">Place Order</button>
+
+</form>
+
+</body>
+</html>
